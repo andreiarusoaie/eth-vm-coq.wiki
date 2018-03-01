@@ -7,6 +7,7 @@ This wiki contains a list of materials that we think they are relevant for this 
   * Several introductory tips on blockchain and Bitcoin.
 * [Ethereum: A Secure Decentralised Generalised Transaction Ledger](https://github.com/ethereum/yellowpaper)
   * This is the Yellow Paper and contains the main specification for Ethereum and its corresponding Virtual Machine.
+  * For convenience a generated PDF is available [here](https://profs.info.uaic.ro/~arusoaie.andrei/Paper.pdf).
 
 ### Semantics and Verification
 * [Defining the Ethereum Virtual Machine for Interactive Theorem Provers](http://fc17.ifca.ai/wtsc/Defining%20the%20Ethereum%20Virtual%20Machine%20for%20Interactive%20Theorem%20Provers.pdf)
