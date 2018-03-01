@@ -10,7 +10,8 @@ This wiki contains a list of materials that we think they are relevant for this 
 
 ### Semantics and Verification
 * [Defining the Ethereum Virtual Machine for Interactive Theorem Provers](http://fc17.ifca.ai/wtsc/Defining%20the%20Ethereum%20Virtual%20Machine%20for%20Interactive%20Theorem%20Provers.pdf)
-  * Code on [Github](https://github.com/pirapira/eth-isabelle)
+  * [Ethereum in LEM](https://github.com/mrsmkl/ethereum-lem)
+  * Verification (Isabelle/HOL) code on [Github](https://github.com/pirapira/eth-isabelle).
   * Hints: the LEM formalisation of the EVM; Hoare Logic at the level of the Isabelle/HOL code generated from LEM.
 * [KEVM: A Complete Semantics of the Ethereum Virtual Machine](https://www.ideals.illinois.edu/handle/2142/97207) - technical reports
   * Code on [Github](https://github.com/kframework/evm-semantics)
