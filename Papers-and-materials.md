@@ -19,7 +19,9 @@ This wiki contains a list of materials that we think they are relevant for this 
   * Hints: the K semantics of EVM; Matching Logic proofs for ERC20 compliant contracts.
 * [Formal Verification of Smart Contracts](http://antoine.delignat-lavaud.fr/doc/plas16.pdf)
   * Hints: Translation of Solidity (smart contracts)  to F*.
-
+* [A Semantic Framework for the Security Analysis of Ethereum smart contracts](https://secpriv.tuwien.ac.at/fileadmin/t/secpriv/Papers/post2018-tr.pdf)
+  * This is the newest formalization of the EVM.
+  * Focused on security.
 ### Wikis
 * [White Paper](https://github.com/ethereum/wiki/wiki/White-Paper)
 
